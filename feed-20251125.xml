@@ -102,7 +102,7 @@
 <![CDATA[ https://example.com/job-2 ]]>
 </url>
 <cpc>
-<![CDATA[ abc ]]>
+<![CDATA[ 0.3 ]]>
 </cpc>
 <country>
 <![CDATA[ United States ]]>
